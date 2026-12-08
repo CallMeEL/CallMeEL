@@ -1,68 +1,64 @@
-# Hi, I'm a Full Stack Web Developer 👋
+# Hi, I'm Manuel Tanbica Graciello 👋
 
-**Building practical web applications and turning ideas into real-world solutions.**
+**Full Stack Web Developer | Building practical web applications and turning ideas into real-world solutions.**
 
-Halo! Saya seorang Full Stack Web Developer yang berfokus pada pengembangan aplikasi web, khususnya menggunakan PHP dan Laravel.
-
-I enjoy building web applications, developing backend systems, integrating APIs, and creating functional user interfaces. I believe in continuous learning, clean code, and building solutions that solve real-world problems.
+I am a Full Stack Web Developer specializing in web application development using **PHP** and **Laravel**. I enjoy building scalable backend systems, integrating REST APIs, and crafting functional, responsive user interfaces. I believe in continuous learning, clean code, and building software that solves real-world problems.
 
 ---
 
 ### 👨‍💻 About Me
 
 - 💻 Full Stack Web Developer with hands-on project experience.
-- 🚀 Experienced in developing web applications using Laravel.
-- ⚙️ Interested in backend development, REST APIs, and system integration.
-- 🗄️ Experienced in database design and management using MySQL.
-- 🎨 Working with modern frontend technologies to build responsive interfaces.
-- 🌱 Always learning and improving my development skills.
+- 🚀 Experienced in developing web applications using **Laravel**.
+- ⚙️ Focused on backend architecture, **REST APIs**, and system integration.
+- 🗄️ Proficient in relational database design and management using **MySQL**.
+- 🎨 Skilled in building responsive interfaces with modern frontend tools.
+- 🌱 Continuously learning and improving software engineering best practices.
 
 ---
 
 ### 🛠️ Tech Stack
 
-**Backend Development**
+**Backend Development**  
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 
-- PHP
-- Laravel
+**Frontend Development**  
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-**Frontend Development**
+**Database & API**  
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
 
-- HTML5
-- CSS3
-- JavaScript
-- jQuery
-- Bootstrap
-
-**Database & API**
-
-- MySQL
-- REST API
-- AJAX
-- JSON
-
-**Tools & Technologies**
-
-- Git & GitHub
-- Postman
-- Visual Studio Code
-- Google Search Console
-- Google Analytics 4
+**Tools & Analytics**  
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Google Analytics](https://img.shields.io/badge/Google_Analytics_4-E37400?style=for-the-badge&logo=google-analytics&logoColor=white)
+![Google Search Console](https://img.shields.io/badge/Search_Console-458CF5?style=for-the-badge&logo=google-search-console&logoColor=white)
 
 ---
 
 ### 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=CallMeEL&show_icons=true&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=CallMeEL\&show_icons=true\&hide_border=true\&rank_icon=github)" alt="GitHub Stats" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=CallMeEL&layout=compact&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=CallMeEL\&layout=compact\&hide_border=true)" alt="Top Languages" />
-\</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=CallMeEL&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CallMeEL&layout=compact&hide_border=true&theme=tokyonight" alt="Top Languages" />
+</p>
 
 ---
 
 ### 🐍 Contribution Snake
 
-\<p align="center">   \<img src="[https://raw.githubusercontent.com/CallMeEL/CallMeEL/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/CallMeEL/CallMeEL/output/github-contribution-grid-snake.svg)" alt="GitHub Contribution Snake" /> \</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CallMeEL/CallMeEL/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+</p>
 
 ---
 
@@ -70,12 +66,12 @@ I enjoy building web applications, developing backend systems, integrating APIs,
 
 I'm always open to connecting with fellow developers, sharing knowledge, and exploring new opportunities.
 
-- 💼 LinkedIn: [Manuel Tanbica Graciello](www.linkedin.com/in/manuel-tanbica-graciello-22873b2ab)
-- 🐙 GitHub: [@CallMeEL](https://github.com/CallMeEL)
-- 📧 Email: manueltanbica2003@gmail.com
+- 💼 **LinkedIn:** [Manuel Tanbica Graciello](https://www.linkedin.com/in/manuel-tanbica-graciello-22873b2ab)
+- 🐙 **GitHub:** [@CallMeEL](https://github.com/CallMeEL)
+- 📧 **Email:** manueltanbica2003@gmail.com
 
 ---
 
-\<p align="center">
-&#x20; \<i>"Keep learning, keep building, and keep improving."\</i>
-\</p>
+<p align="center">
+  <i>"Keep learning, keep building, and keep improving."</i>
+</p>

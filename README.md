@@ -48,8 +48,8 @@ I am a Full Stack Web Developer specializing in web application development usin
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=CallMeEL&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CallMeEL&layout=compact&hide_border=true&theme=tokyonight" alt="Top Languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=CallMeEL&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=CallMeEL&layout=compact&hide_border=true&theme=tokyonight" alt="Top Languages" />
 </p>
 
 ---
